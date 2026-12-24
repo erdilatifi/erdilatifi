@@ -4,7 +4,7 @@
 
 I work across application architecture, backend services, data layers, infrastructure, and user interfaces. My strongest interest is in the parts of software where correctness matters: transactional workflows, tenant isolation, distributed job execution, offline-first systems, and trustworthy AI pipelines. I care about measurable behavior, clear failure modes, and systems that remain understandable under load.
 
-[Portfolio](https://erdilatifi.vercel.app/) · [GitHub](https://github.com/erdilatifi)
+ [GitHub](https://github.com/erdilatifi)
 
 ## Selected work
 
