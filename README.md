@@ -4,7 +4,7 @@
 
 I work at the intersection of applied AI, backend engineering, distributed systems, and full-stack product development. My projects range from AI-powered creative and marketing workflows to evidence-grounded language-model systems, cloud infrastructure experiments, and business software. I care about more than getting a feature to work: I focus on system architecture, data correctness, reliability, and turning complex capabilities into useful products.
 
-[Portfolio](https://erdilatifi.vercel.app/) · [GitHub](https://github.com/erdilatifi)
+[GitHub](https://github.com/erdilatifi)
 
 ## Featured engineering work
 
