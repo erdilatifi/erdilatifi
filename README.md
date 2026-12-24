@@ -1,31 +1,47 @@
-## Erdi Latifi
+# Erdi Latifi
 
-Full-stack software engineer. I build web applications, backend services and desktop software, from the database schema to the interface, and I care about systems that stay correct under load: transactional booking, isolated tenants, background job pipelines and payment flows.
+**Full-stack and systems software engineer building reliable products end to end.**
 
-Portfolio: [erdilatifi.vercel.app](https://erdilatifi.vercel.app/)
+I work across application architecture, backend services, data layers, infrastructure, and user interfaces. My strongest interest is in the parts of software where correctness matters: transactional workflows, tenant isolation, distributed job execution, offline-first systems, and trustworthy AI pipelines. I care about measurable behavior, clear failure modes, and systems that remain understandable under load.
 
-### Selected projects
+[Portfolio](https://erdilatifi.vercel.app/) · [GitHub](https://github.com/erdilatifi)
 
-| Project | What it is | Stack |
-| ------- | ---------- | ----- |
-| [BlastRadius](https://github.com/erdilatifi/BlastRadius) | Proves tenant isolation on multi-tenant Kubernetes by injecting faults into one tenant and measuring the impact on the others | Rust, Kubernetes, Chaos Mesh, Helm, Argo CD, Prometheus, React |
-| [SlotLine](https://github.com/erdilatifi/SlotLine) | Appointment booking platform where PostgreSQL exclusion constraints make double bookings impossible | NestJS, React, TypeScript, PostgreSQL |
-| [DriveWise](https://github.com/erdilatifi/DriveWise) | Driving theory exam preparation with a web app, a mobile app and an admin panel | Next.js, Expo, Supabase, Paddle |
-| [Distributed Background Computation](https://github.com/erdilatifi/Distributed-Background-Computation) | Parallel background jobs with live progress over SSE and WebSockets | FastAPI, Celery, Redis, Next.js |
-| [Flowfoundry](https://github.com/erdilatifi/Project-Management-App) | Project management with workspaces, Kanban boards and real-time chat | Next.js, Supabase, TypeScript |
-| [FinanceTracker](https://github.com/erdilatifi/FinanceTracker) | Personal finance desktop app with budgets, recurring rules and reports | C#, WPF, .NET 8, EF Core, SQLite |
-| [SkyRoute](https://github.com/erdilatifi/SkyRoute) | Visual explorer for shortest-path algorithms on an airline network | Next.js, TypeScript, D3 |
-| [NamifyAI](https://github.com/erdilatifi/NamifyAI) | AI business name generator with subscriptions | Next.js, Prisma, OpenAI, Stripe |
+## Selected work
 
-### Tools I work with
+| Project | Engineering focus | Technologies |
+| --- | --- | --- |
+| [Lumen](https://github.com/erdilatifi/lumen) | Local-first RAG engine and LLM answer-verification toolkit. Combines dense and BM25 retrieval, sentence-level evidence checking with a local NLI model, cited answers, and abstention paths. Includes a Rust engine, Python SDK, CLI, OpenAI-compatible proxy, REST/SSE and MCP interfaces, GitHub Action, and evaluation/calibration tooling. Its benchmark results and known failure modes are documented in a claims ledger. | Rust, Python, SQLite, hybrid retrieval, NLI, REST, SSE, MCP |
+| [BlastRadius](https://github.com/erdilatifi/BlastRadius) | Tests tenant isolation in multi-tenant Kubernetes by injecting faults into one tenant and measuring the impact on other tenants. Focuses on blast-radius boundaries and observable failure behavior. | Rust, Kubernetes, Chaos Mesh, Helm, Argo CD, Prometheus, React |
+| [SlotLine](https://github.com/erdilatifi/SlotLine) | Appointment booking system where PostgreSQL exclusion constraints enforce non-overlapping reservations at the database layer, preventing double-booking races rather than relying on application-level checks alone. | NestJS, React, TypeScript, PostgreSQL |
+| [Distributed Background Computation](https://github.com/erdilatifi/Distributed-Background-Computation) | Parallel background-computation pipeline with distributed task execution and live job progress streamed to clients over SSE and WebSockets. | FastAPI, Celery, Redis, Next.js |
+| [FlotaPlus](https://github.com/erdilatifi/flotaplus) · [Product](https://flotaplus.com) | Commercial, offline-first Windows desktop software for car-rental operations. After one-time activation, operational data stays in local SQLite; contracts, invoices, reports, backups, and restores work without an internet connection. The public repository contains the application update feed; the application source is proprietary. | Windows desktop, SQLite |
+| [TourixAI](https://tourixai.com) | AI-powered creative workflow for travel agencies, generating cinematic travel scenes, ad captions, and social-ready travel marketing designs. | AI content generation |
+| [DriveWise](https://github.com/erdilatifi/DriveWise) | Driving-theory exam preparation product spanning a web application, mobile app, and administration panel, with subscription/payment integration. | Next.js, Expo, Supabase, Paddle |
+| [Flowfoundry](https://github.com/erdilatifi/Project-Management-App) | Collaborative project-management app with workspace isolation, Kanban workflows, and real-time chat. | Next.js, Supabase, TypeScript |
+| [FinanceTracker](https://github.com/erdilatifi/FinanceTracker) | Desktop personal-finance application with budgets, recurring transaction rules, and reporting. | C#, WPF, .NET 8, EF Core, SQLite |
+| [SkyRoute](https://github.com/erdilatifi/SkyRoute) | Interactive visualization tool for shortest-path algorithms over an airline route network. | Next.js, TypeScript, D3 |
+| [NamifyAI](https://github.com/erdilatifi/NamifyAI) | AI-assisted business-name generation product with subscription billing. | Next.js, Prisma, OpenAI, Stripe |
+
+## Engineering focus
+
+- **Data correctness:** transactional workflows, database-enforced invariants, tenant boundaries, and reliable state transitions.
+- **Distributed systems:** background workers, queues, concurrency, progress streaming, retries, and operational visibility.
+- **AI systems:** retrieval-augmented generation, hybrid search, evidence attribution, NLI-based verification, evaluation, and calibration.
+- **Product delivery:** web, mobile, and desktop applications; API design; authentication; payments; deployment and observability.
+
+## Tools
 
 - **Languages:** TypeScript, JavaScript, Rust, Python, C#, PHP, SQL
-- **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Native with Expo
+- **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, React Native, Expo
 - **Backend:** Node.js, NestJS, FastAPI, Celery, .NET
 - **Data:** PostgreSQL, Supabase, Prisma, Redis, MySQL, SQLite
 - **Infrastructure:** Docker, Kubernetes, Helm, Argo CD, Terraform, GitHub Actions, Vercel, Railway
 - **Payments and auth:** Stripe, Paddle, Clerk, Supabase Auth
 
-### Licensing
+## Licensing
 
-My public repositories are source-available under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). You are welcome to read, learn from and experiment with the code. Commercial use requires my written permission.
+Licensing is project-specific:
+
+- [Lumen](https://github.com/erdilatifi/lumen) is licensed under Apache-2.0.
+- FlotaPlus is commercial, proprietary software; its public repository publishes update metadata, not application source code.
+- My other source-available repositories use the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). They can be read, studied, and experimented with; commercial use requires my written permission.
